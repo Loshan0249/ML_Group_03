@@ -1,0 +1,11 @@
+data/*
+!data/README.md
+!data/sample/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+kaggle.json
+.streamlit/secrets.toml
+.DS_Store
